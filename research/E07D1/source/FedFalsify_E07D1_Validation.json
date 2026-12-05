@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "six_unique_unprotected_conditions": true,
+    "frozen_fit_and_metric_covariate_only": true,
+    "frozen_fit_and_metric_minority_sparse": true,
+    "frozen_fit_and_metric_mean_centered": true,
+    "frozen_fit_and_metric_reference_anchor": true,
+    "frozen_fit_and_metric_unconstrained": true,
+    "frozen_fit_and_metric_rank_alias": true,
+    "FedFalsify_E07B_Recovery_V3_Final_Tables.zip_sha": true,
+    "FedFalsify_E07C_Final_Tables.zip_sha": true,
+    "frozen_source": true,
+    "receipt_roundtrip_and_corruption_rejection": true,
+    "single_cell_compiles": true
+  },
+  "local_numpy": "2.3.5",
+  "worker_sha": "e1f1008817fb99706666b8f8782f65dbcf8bee761fefb2f267d20932d2e51455",
+  "limitations": [
+    "No original BFSR GP or SMC executed locally",
+    "No Colab dependency installation tested for D1",
+    "No claim of exact E06C numerical replay under BFSR environment",
+    "Pilot only; no scientific comparison claim"
+  ]
+}

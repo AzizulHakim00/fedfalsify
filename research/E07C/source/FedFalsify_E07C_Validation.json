@@ -1,0 +1,91 @@
+{
+  "status": "LOCAL_VALIDATION_PASS",
+  "scientific_run_executed": false,
+  "runtime_validation": "Colab exact pinned environment not executed here",
+  "local_versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3"
+  },
+  "worker_sha256": "c5029755c389e8d9766b3a01c0c1520e33bbdca8241279b5948c0d34db6e1414",
+  "checks": {
+    "preflight": {
+      "dsl_sample": {
+        "status": "PASS",
+        "objective": 0.14924840225870611,
+        "reference": 0.14924840226048283,
+        "gap": 8.342301593966539e-07
+      },
+      "dirty_sample": {
+        "status": "PASS",
+        "objective": 0.13636696772684287,
+        "reference": 0.13636696772780754,
+        "gap": 8.117476213431729e-08
+      },
+      "dsl_equal": {
+        "status": "PASS",
+        "objective": 0.1478305635426532,
+        "reference": 0.1478305635474349,
+        "gap": 8.770765425325511e-07
+      },
+      "dirty_equal": {
+        "status": "PASS",
+        "objective": 0.13492059969479164,
+        "reference": 0.13492059969514072,
+        "gap": 1.471762761939832e-07
+      },
+      "covariate_only": "PASS",
+      "minority_sparse": "PASS",
+      "mean_centered": "PASS",
+      "reference_anchor": "PASS",
+      "unconstrained": "PASS",
+      "rank_alias": "PASS",
+      "K16_covariate_only": "PASS",
+      "K16_minority_sparse": "PASS",
+      "K16_mean_centered": "PASS",
+      "K16_reference_anchor": "PASS",
+      "K16_unconstrained": "PASS",
+      "K16_rank_alias": "PASS"
+    },
+    "priors": {
+      "E06C": {
+        "sha256": "b2ff6eece7d2b509080c1441f796917bc3ed797f7ab0559b84cfa7da3a4a9413",
+        "file": "FedFalsify_E06C_Final_Tables.zip",
+        "included_entries": 41
+      },
+      "E07B": {
+        "sha256": "bf4670866e1b58b11ba63ddf160efb5b82cf1e93f5253cacaa70de585faf70d5",
+        "file": "FedFalsify_E07B_Recovery_V3_Final_Tables.zip",
+        "included_entries": 48
+      }
+    },
+    "checkpoint_roundtrip_and_partial_export": "PASS",
+    "tamper_rejection": "PASS",
+    "final_render_bootstrap_export_fixture": "PASS",
+    "seed_disjointness": "PASS",
+    "conditions": {
+      "total": 432,
+      "standard": 288,
+      "weak": 144,
+      "fresh_seeds": [
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012
+      ],
+      "prior_registry_seed_count": 149
+    },
+    "single_cell_embedded_source": "PASS"
+  },
+  "launcher_sha256": "5c2e5db3573a5eca31a851ddce67ade22178f0f381a873d03032c59f13937c04",
+  "notebook_sha256": "4cd186bd5358b819f78dce5b9d1ba2d8b4311a59558e991af828888042043f16"
+}
