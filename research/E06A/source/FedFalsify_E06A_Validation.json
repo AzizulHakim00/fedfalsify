@@ -1,0 +1,32 @@
+{
+  "build": "E06A-IDENTIFICATION-V1",
+  "tests": {
+    "matrix": "PASS",
+    "protected": "PASS",
+    "scenario_covariate_only": "PASS",
+    "scenario_minority_sparse": "PASS",
+    "scenario_mean_centered": "PASS",
+    "scenario_reference_anchor": "PASS",
+    "scenario_unconstrained": "PASS",
+    "scenario_rank_alias": "PASS",
+    "interval_propagation": "PASS",
+    "sufficient_statistics": "PASS",
+    "archive_138_members": "PASS",
+    "matched_mechanisms": "PASS",
+    "commit_restore_replay_export": "PASS",
+    "corruption_refusal": "PASS",
+    "single_cell_source_and_full_run_default": "PASS"
+  },
+  "passed": 15,
+  "worker_sha256": "b4a90009d973fecbeded690c500b62555626f483feb313dfc68e9e9de9481843",
+  "prior_archive_sha256": "ba96808ace176f40ba456ecd8f4851851d1ec259310deec48ba529605eab1ffa",
+  "offline_environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "runtime_target": "Python 3.13.16, pinned packages",
+  "scientific_conditions_executed": 0,
+  "limitations": "Engineering fixtures run with local versions, not exact Colab runtime. No full scientific run, no external baseline or distributed deployment. No claim of certification guarantees."
+}
