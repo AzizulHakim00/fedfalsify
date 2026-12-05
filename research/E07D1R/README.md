@@ -1,0 +1,9 @@
+# E07-D1R — Bayesian operator-domain diagnosis
+
+Status: implementation prepared locally; actual Colab execution pending. Engineering/development only, not confirmatory evidence.
+
+Inputs: frozen E07-D1 final archive SHA-256 `04aabc7520456bcd3cc992c8cf856edafa3c6a3a8f6016691b8525b5c3cee4db`; original BFSR commit `111a153460c7df310b8ded05f6f25a58e0bff6a6`; six original hash-verified stage1.pkl candidate collections retained on Drive. Do not regenerate missing candidates or overwrite E07-D1.
+
+Protocol: 38 original candidate objects, 13 historical failures and 25 historical successes. Replay original and sqrt-consistent variants (76 attempts) with 200 draws, two chains, n0=96, sampling seed 1. Per-candidate deterministic process seeds; exact stochastic reproduction is not guaranteed. Only explicit Sqrt translation is modified in the adaptation; log, division, power, exp and other operators are investigated but unchanged. Native NumPy/PyTensor fixture gate must pass before replay. Record per-client numeric probes and initial model log probabilities, failures, model and trace artifacts, posterior diagnostics, selection by training marginal likelihood, and held-out predictions after selection. No protected confirmation seeds. All outcomes, including failures, remain in the record.
+
+Local checks: archive/member hashes, all six training data fingerprints, candidate inventory, expression parsing, standalone NumPy sqrt fixture, checkpoint corruption rejection, mock partial/final export, Python and notebook syntax/schema (17/17 passed). Native BFSR sampling and candidate pickle validation require the Colab runtime and original Drive artifacts. Initial four attempts cover one historical failure and one successful control; after audit, remove the run limit to finish all 76. This commit records the protocol only, not a completed experiment or the locally generated notebook.
