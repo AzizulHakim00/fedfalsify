@@ -1,0 +1,47 @@
+{
+  "build": "E06C-ADAPTIVE-V1",
+  "worker_sha256": "38f5e8658a941a6d1bc62943d557e85f380b60d5ff6199427a168ec239993816",
+  "prior_sha256": "f61d47c01ad35f04f706796d231d34efa4ca1f19311f1fa745ad3d57ce67b420",
+  "checks": {
+    "prior_archive_30_hashes_and_frozen_worker": "PASS",
+    "runtime_preflight": {
+      "matrix_and_seeds": "PASS",
+      "cross_client_screen": "PASS",
+      "honest_missing_coordinates": "PASS",
+      "alias_groups": "PASS",
+      "scenario_covariate_only": "PASS",
+      "scenario_minority_sparse": "PASS",
+      "scenario_mean_centered": "PASS",
+      "scenario_reference_anchor": "PASS",
+      "scenario_unconstrained": "PASS",
+      "scenario_rank_alias": "PASS"
+    },
+    "18_K16_imbalanced_shifted_fixtures_all_72_final_and_72_stability_fits_converged": "PASS",
+    "four_checkpoint_prediction_and_metric_replay": "PASS",
+    "tampered_checkpoint_and_model_rejected": "PASS",
+    "fixture_summary_contrasts_decision_and_export": "PASS",
+    "one_cell_source_and_full_run_configuration": "PASS"
+  },
+  "local_environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3"
+  },
+  "fresh_conditions": 432,
+  "standard": 288,
+  "weak": 144,
+  "prediction_records": 5616,
+  "structure_records": 4752,
+  "inference_records": 4320,
+  "tuning_records": 6912,
+  "final_solver_records": 1728,
+  "stability_fits": 1728,
+  "limitations": [
+    "Local engineering and fixture runs only; fresh scientific conditions and pinned Colab environment not executed.",
+    "Inherited B reduced inference uses zero placeholders; new methods withhold omitted-dependent coordinates and retain conditional labels.",
+    "No formal stability selection error control or valid inference under misspecified reduced models.",
+    "Classical F and Fisher p-values require model assumptions and independent clients.",
+    "No real network, privacy, causal or fairness guarantee."
+  ]
+}

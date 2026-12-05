@@ -1,0 +1,31 @@
+{
+  "build": "E06B-STRUCTURED-V1",
+  "worker_sha256": "965296edb34e423324ffb33c17434707bd900410cccee753db660a8749036895",
+  "prior_sha256": "6af880bc7ad257f78fe9c28cc68a79b9eedf1c65dd177d3c5a41b6cdfb352e21",
+  "runtime_preflight_groups": 11,
+  "offline_checks": {
+    "prior_archive_18_included_hashes_and_frozen_source": "PASS",
+    "runtime_engineering_preflight_11_groups": "PASS",
+    "nine_additional_K16_shifted_high_noise_fixtures_including_three_weak": "PASS",
+    "all_27_fixture_final_solvers_converged": "PASS",
+    "four_checkpoint_metric_and_prediction_replay": "PASS",
+    "tampered_checkpoint_rows_refused": "PASS",
+    "tampered_model_payload_refused": "PASS",
+    "summary_strata_bootstrap_and_development_decision_export": "PASS",
+    "fixture_zip_integrity": "PASS",
+    "single_cell_compile_and_embedded_fingerprint": "PASS"
+  },
+  "planned_conditions": 432,
+  "standard_conditions": 288,
+  "weak_conditions": 144,
+  "prediction_records": 4320,
+  "structure_records": 3456,
+  "inference_records": 1728,
+  "limitations": [
+    "Engineering/fixture runs only, not the 432 scientific conditions.",
+    "Local Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, pandas 2.2.3; Colab pinned environment untested.",
+    "Median convention uses a convex latent center and post-fit median recentering, not a hard majority constraint.",
+    "Conditional reduced inference may miss omissions; screening and HC3 coverage are approximate.",
+    "No external benchmark or network/privacy claims."
+  ]
+}
