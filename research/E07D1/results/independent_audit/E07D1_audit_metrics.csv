@@ -1,0 +1,21 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: E07D1_audit_metrics.csv>
+index,id,seed,regime,K,balance,overlap,noise,strength,method,status,nmse,common_nmse,worst_client_mse,complexity,candidate
+0,D1_01,63991,covariate_only,4,balanced,shifted,0.1,standard,adaptive_group,PASS,0.0001970868048356,0.0001707133737672,0.000591972401285,,
+1,D1_01,63991,covariate_only,4,balanced,shifted,0.1,standard,pooled_BIC,PASS,9.575580317011008e-05,7.821813825348967e-05,0.000332948246304,,
+2,D1_01,63991,covariate_only,4,balanced,shifted,0.1,standard,bfsr_raw_extended,PASS,0.7947771466815091,0.7925100026572665,2.231791113193016,15.0,0.0
+3,D1_02,63992,minority_sparse,4,balanced,shifted,0.3,weak,adaptive_group,PASS,0.0034026591680199,0.0146781728873878,0.0113462559032086,,
+4,D1_02,63992,minority_sparse,4,balanced,shifted,0.3,weak,pooled_BIC,PASS,0.0163087994910191,0.0327198531110592,0.085087572763001,,
+5,D1_02,63992,minority_sparse,4,balanced,shifted,0.3,weak,bfsr_raw_extended,PASS,0.5384969600474682,0.2724131952587065,1.5269619323156205,6.0,0.0
+6,D1_03,63993,mean_centered,4,balanced,shifted,0.1,standard,adaptive_group,PASS,0.0012650265413388,0.0107894716192285,0.00803454550243,,
+7,D1_03,63993,mean_centered,4,balanced,shifted,0.1,standard,pooled_BIC,PASS,0.3317947202586504,0.7492726469185782,1.768625024480044,,
+8,D1_03,63993,mean_centered,4,balanced,shifted,0.1,standard,bfsr_raw_extended,PASS,1.031486509265122,1.187570345690251,7.16450114969629,6.0,0.0
+9,D1_04,63994,reference_anchor,4,balanced,shifted,0.3,standard,adaptive_group,PASS,0.0029530573094834,0.0028530795845148,0.025872669118487,,
+10,D1_04,63994,reference_anchor,4,balanced,shifted,0.3,standard,pooled_BIC,PASS,0.1014087630576345,0.1561600475253105,0.5557880984306146,,
+11,D1_04,63994,reference_anchor,4,balanced,shifted,0.3,standard,bfsr_raw_extended,PARTIAL_CANDIDATES,1.1385350070616522,1.0183520615924126,8.417177430320972,7.0,4.0
+12,D1_05,63995,unconstrained,4,balanced,shifted,0.1,standard,adaptive_group,PASS,0.0006714692819776,0.0009149381744065,0.0037300934311602,,
+13,D1_05,63995,unconstrained,4,balanced,shifted,0.1,standard,pooled_BIC,PASS,0.0962247495751439,0.1967208701429686,0.4575990599936829,,
+14,D1_05,63995,unconstrained,4,balanced,shifted,0.1,standard,bfsr_raw_extended,PASS,0.7340150529970305,0.5826954028482776,2.091135871023414,3.0,0.0
+15,D1_06,63996,rank_alias,4,balanced,shifted,0.3,standard,adaptive_group,PASS,0.0045857088919944,0.0347595277930934,0.027852448887175,,
+16,D1_06,63996,rank_alias,4,balanced,shifted,0.3,standard,pooled_BIC,PASS,0.0351923973477087,0.068617604585135,0.2319208075131882,,
+17,D1_06,63996,rank_alias,4,balanced,shifted,0.3,standard,bfsr_raw_extended,ALL_CANDIDATES_FAILED,,,,,
