@@ -1,0 +1,203 @@
+{
+  "url": "https://github.com/mattiabilla/BFSR.git",
+  "commit": "111a153460c7df310b8ded05f6f25a58e0bff6a6",
+  "tree": "e5ffca10013da97ab9afc90339a849275f72ae9c",
+  "files": {
+    "README.md": {
+      "git_blob": "3cf174636776de34b5718f61a77fbb672f169cc9",
+      "sha256": "5842d53947604b6ef5d12f26605eef7f26d70a0eb8fda4acfd885c2593eca366",
+      "size": 1141
+    },
+    "examples/BFSR.ipynb": {
+      "git_blob": "8aeb9b26a2e51f1b520beda18fc7d5e3388a9a08",
+      "sha256": "a9b42454555cf8b3449d0599b8148ed51cba5865a3c19911730e9cfaa2dfbe10",
+      "size": 60304
+    },
+    "examples/Mean_Shift.ipynb": {
+      "git_blob": "18c162f442fc72a014bd2807dd6022d8e27dd318",
+      "sha256": "e2f4b0aa5d39c7e84d5c33f8f7b5c5562dc6015fb13c9d82d914f5be69e280e8",
+      "size": 34398
+    },
+    "examples/breast.csv": {
+      "git_blob": "7af310eaafed5101e2f4b4722fe2fdb82195148a",
+      "sha256": "e89e87063de0b8a46800a0993359ac11f979295d9c659a5a15af11a346044c81",
+      "size": 6855254
+    },
+    "examples/echo.csv": {
+      "git_blob": "2cdeefa5afecb66dd78e3c8b3344daab8e070f86",
+      "sha256": "7bb08ba94d939649ba67b9c5a63270fcca0f8768234b97b0b66b5fe6fc008a99",
+      "size": 2450262
+    },
+    "examples/f5.csv": {
+      "git_blob": "9d42e09a2855db0bdbbe43fa5ad94e128f141a4d",
+      "sha256": "f0bebe8c44745d196077a3618350e43d5f3c4b2d76d67100b73ae3f89b9c8263",
+      "size": 304565
+    },
+    "examples/houses.csv": {
+      "git_blob": "b36ee056e1d87504c6f3d583231e2f07b2ecf112",
+      "sha256": "780f1fb7d91fe4c313509ec39dbbbb0d1f3935556771fbfab1aaec3d405fd43a",
+      "size": 2016584
+    },
+    "examples/pollen.csv": {
+      "git_blob": "dfa181c38d84bc65a259cbab029f583992bc930d",
+      "sha256": "f5e72510f25be5be417fc82a5547d49b1bd96002358628bb3488769584111d6e",
+      "size": 375226
+    },
+    "requirements.txt": {
+      "git_blob": "cafaee8365ab0e0d53f8aca563dbea87efaa8f2c",
+      "sha256": "6651dd37ea172515034fa187004271b9c7a6e0335870f49eb95a885836c8975f",
+      "size": 144
+    },
+    "symbolic_regression/Ensembler.py": {
+      "git_blob": "0117856dd2e8253d437ba4fbc8ec0d212c860a1c",
+      "sha256": "001dd5f6658a88a5e03d5672a94de65278ed67958f73d69044b053134b4b91e8",
+      "size": 3288
+    },
+    "symbolic_regression/Node.py": {
+      "git_blob": "f1c4e7ed9196a10af78015962e0811e42657d373",
+      "sha256": "baebd353fc4664bbb8b9964a4ab3bc2d3c1b201d609fbfe571758dbfa423f33c",
+      "size": 34629
+    },
+    "symbolic_regression/Population.py": {
+      "git_blob": "013866f83e338eca8bf5471b5b7bd4ef8063f169",
+      "sha256": "49bcf019ca2cd519afeb495b61c474a51f06611eada46cc2a0e2d415bdb81473",
+      "size": 1029
+    },
+    "symbolic_regression/Program.py": {
+      "git_blob": "d4f68c89838524ecbb06afddf68de24d0c00ecc3",
+      "sha256": "2fa1c6fb948dc6cf5a4a0f22c43701fc4040b6206fa72a2dd27f3361fb3eebf0",
+      "size": 75438
+    },
+    "symbolic_regression/SymbolicRegressor.py": {
+      "git_blob": "c523d26ab3f40ab7f07b861f507511c980a33c9b",
+      "sha256": "ceeffd9c167871a58e67cf19de6ac3dd7d5a3b95d745b8ad7c9240f02f871792",
+      "size": 100019
+    },
+    "symbolic_regression/callbacks/CallbackBase.py": {
+      "git_blob": "7c991674d597f0abfa4df93c1efc6df80f859746",
+      "sha256": "d03f3e3716de35d81cf71ceb36208abe0db561f6f759c57a5717047aa190d160",
+      "size": 1320
+    },
+    "symbolic_regression/callbacks/CallbackSave.py": {
+      "git_blob": "9c73bd0bdc468f05916fd24f257382fae6fa24b5",
+      "sha256": "8f98c14fd0260db407eca531be9155f399d31c569479ab76dd4ed5eaefb41c1b",
+      "size": 1522
+    },
+    "symbolic_regression/callbacks/CallbackStatistics.py": {
+      "git_blob": "9e42acf1c1603d1620f30cd777b5c599d717344a",
+      "sha256": "30959d38717bc9fe74863069138e288144716470770e343993dc00cd395a61db",
+      "size": 5901
+    },
+    "symbolic_regression/callbacks/__pycache__/CallbackBase.cpython-39.pyc": {
+      "git_blob": "612c59452d196383da519480a921171b27c3c73f",
+      "sha256": "27a495322f87ec05569d7c92fb0eba022afc97f213ee655b969ccaa8172d96b3",
+      "size": 2808
+    },
+    "symbolic_regression/callbacks/__pycache__/CallbackSave.cpython-39.pyc": {
+      "git_blob": "0a5de53566e70af3e269ae32e2d4958bc8df12ea",
+      "sha256": "b8be31f81861fbc88f6ff322685e9c2a09c3707318d2cdadc33a74f904e439a8",
+      "size": 1628
+    },
+    "symbolic_regression/callbacks/__pycache__/CallbackStatistics.cpython-39.pyc": {
+      "git_blob": "4a302c8bc1b68634030a37bfb63c09d3183c2628",
+      "sha256": "a79eed1be7436e67a98a643b13f612ea0ed848eb5bcf29699f4ef03d4dc03606",
+      "size": 5200
+    },
+    "symbolic_regression/multiobjective/__pycache__/hypervolume.cpython-39.pyc": {
+      "git_blob": "7362a10db8ee2ca66308d258ba955518f8d437ed",
+      "sha256": "6d182d685db579631abe44b673a37f567612cc96c41a2dce0e6a57399c7506f3",
+      "size": 10798
+    },
+    "symbolic_regression/multiobjective/__pycache__/optimization.cpython-39.pyc": {
+      "git_blob": "28c4dd4a765a013b701e742a0cf9a4e26cf4b0e8",
+      "sha256": "2652ab4b6d78c9305ded4503f2dfbac0db6be57057b7361fa0256b22c6298ec3",
+      "size": 15770
+    },
+    "symbolic_regression/multiobjective/fitness/Base.py": {
+      "git_blob": "d4b89e38955d00f0f54f7c8fb890944555803b35",
+      "sha256": "b245719ab17d4887e853792b95037aa61511b98d556175cf166d9bb80d35bc10",
+      "size": 2083
+    },
+    "symbolic_regression/multiobjective/fitness/Classification.py": {
+      "git_blob": "dcd73e2d421aaa2c276e9acdcede4915d9e5b449",
+      "sha256": "1c309682655c0744836c8baa0eff7f41bd776ed25d880791f75e0187734cce27",
+      "size": 16252
+    },
+    "symbolic_regression/multiobjective/fitness/Correlation.py": {
+      "git_blob": "48cc3755245fefe95bc08541728522db4c80b8be",
+      "sha256": "a8c317f033c2f4df529decda99833c3f6fa0d7d21ed6fe8b4d8282d113a9cbbb",
+      "size": 1772
+    },
+    "symbolic_regression/multiobjective/fitness/DistributionPreserving.py": {
+      "git_blob": "a355487f58c62746cddddff174514f0d90f446fe",
+      "sha256": "9eb4428aca5bb151faca283ba11084a92d98782d537c2f1505d8c28ab6653feb",
+      "size": 2444
+    },
+    "symbolic_regression/multiobjective/fitness/Regression.py": {
+      "git_blob": "5a88f2468938f26439c0ec88d443e99af8f26325",
+      "sha256": "3d6e21038321172ca1876cf54c7c03cf1d5d4111a89892b5e7b3496a0ac35ee4",
+      "size": 37678
+    },
+    "symbolic_regression/multiobjective/fitness/Survival.py": {
+      "git_blob": "fcf05919865410a147e07f72b855a662bf1d76bd",
+      "sha256": "a1e15abf4e2e8da374f93a758bd43e6e6e95386843e7c3064f5ea874eb8ec036",
+      "size": 5084
+    },
+    "symbolic_regression/multiobjective/fitness/__init__.py": {
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "symbolic_regression/multiobjective/fitness/__pycache__/Base.cpython-39.pyc": {
+      "git_blob": "9beabcf1d38f73203b2a2ab50adca2e4760bb562",
+      "sha256": "2f4a5d7b3d8c681baca8ea9a1713c643cf6666523cb2d782ad5b17e0c07056a4",
+      "size": 1999
+    },
+    "symbolic_regression/multiobjective/fitness/__pycache__/Correlation.cpython-39.pyc": {
+      "git_blob": "87f1bda1cf3012070c804a7d5b373af2cc61861e",
+      "sha256": "d7a4f328b1d9e6985ac35df0f024169ce53d46041b78e48498295a7bb358f593",
+      "size": 2526
+    },
+    "symbolic_regression/multiobjective/fitness/__pycache__/DistributionPreserving.cpython-39.pyc": {
+      "git_blob": "af5cde7b69537f7fd82c418e8c18ffa24b975bbc",
+      "sha256": "e21aad1f56133692de2673dd18c4fcdcafea4e80a3f4689d5c90e6f9fc7eeb62",
+      "size": 2237
+    },
+    "symbolic_regression/multiobjective/fitness/__pycache__/Regression.cpython-39.pyc": {
+      "git_blob": "0848514f29cebe23b7329afa0165526d4a53a9ea",
+      "sha256": "9a60ed9f6c390f81125c3036df2f6a674d21c48df4b6099763bf3710aea3338f",
+      "size": 26616
+    },
+    "symbolic_regression/multiobjective/fitness/__pycache__/__init__.cpython-39.pyc": {
+      "git_blob": "977f367438fc86d042e2684e8becfcaa9299a3b2",
+      "sha256": "1ea48e5e79490f4fe21c8ccd7f581b6bdbe02006ca0cc90ccb9263d6ea8b2f40",
+      "size": 148
+    },
+    "symbolic_regression/multiobjective/hypervolume.py": {
+      "git_blob": "09a29f44167d025a2b152cd7748737dea3b0a4a2",
+      "sha256": "1279fd60e8861d767cc61eae44f3fb3849898a3edad3be2446c2d0034b276f49",
+      "size": 12912
+    },
+    "symbolic_regression/multiobjective/optimization.py": {
+      "git_blob": "f546ee253d6d57aa201b39c29113c64e575c416a",
+      "sha256": "dceeb3a68d67b95d07062bf96d19f67438096c9e2bb6ced301dbeeb0cb3cf287",
+      "size": 25378
+    },
+    "symbolic_regression/multiobjective/utils.py": {
+      "git_blob": "a6250e734d3e088651a0e2ad07a794952457821a",
+      "sha256": "52a7088e6842551881a6b3c78c3e51fd95ca3929207ec616c1ed244acab3fd5b",
+      "size": 4534
+    },
+    "symbolic_regression/operators.py": {
+      "git_blob": "5fe594d50fb1bb9fd4ade6e33ef399f5bd56ecb0",
+      "sha256": "ef02ed52afc9756c7426c4a5e4789250e13b8cbe0142b1242810244c35820a00",
+      "size": 6524
+    },
+    "symbolic_regression/simplification.py": {
+      "git_blob": "c59bde196d383d05add27128b247e7eaaf567d38",
+      "sha256": "4fd7b72f3c8f7b46132e0f144cb8a35bdfc6479cd85dc7a15bd55bd519522aaf",
+      "size": 6280
+    }
+  },
+  "license_note": "No root LICENSE file in audited tree; no author code redistributed by wrapper."
+}

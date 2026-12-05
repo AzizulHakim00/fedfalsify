@@ -1,0 +1,4 @@
+Question,Decision,Delta_pp,High_noise_delta_pp,Joint_scope_delta_pp,Reason
+Core correction B-R,GO: investigate,11.979166666666668,23.958333333333336,8.854166666666668,"Requires >=5 pp overall/high noise, positive descriptive lower CI, no joint-scope loss"
+Refit control R-A,NO-GO: evidence insufficient,-2.083333333333333,,,Requires >=5 pp and positive descriptive lower CI
+Local support C-A,NO-GO: evidence insufficient,1.5625,,,Support substitution only; not a causal isolation of local discovery

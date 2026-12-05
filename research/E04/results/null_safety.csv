@@ -1,0 +1,8 @@
+method,n,false_shared,false_local
+A2_v11_estimated_noise,48,1,0
+A_v11_known_noise,48,1,0
+J1_full_joint,48,6,3
+J2_estimated_nuisance,48,4,6
+J3_bank_joint,48,3,4
+J4_outer_revision,48,1,0
+O_oracle_core,48,0,0

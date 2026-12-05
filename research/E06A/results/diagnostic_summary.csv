@@ -1,0 +1,7 @@
+regime,n,rank_ok_n,hetero_estimable,hetero_detected,hetero_truth,coverage_n,coverage_estimable,max_ambiguity_error
+covariate_only,48,48,48,2,0,38.0,48,
+mean_centered,48,48,48,48,48,46.0,48,
+minority_sparse,48,48,48,44,48,46.0,48,
+rank_alias,48,0,0,0,48,0.0,0,
+reference_anchor,48,48,48,32,48,48.0,48,
+unconstrained,48,48,48,41,48,46.0,48,3.552713678800501e-15

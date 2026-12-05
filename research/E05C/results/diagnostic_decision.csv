@@ -1,0 +1,6 @@
+Arm,Decision,High_delta_pp,Overall_delta_pp,Low_delta_pp,Low_harms,Joint_scope_delta_pp,Null_shared_delta_pp,Null_local_delta_pp,Failed_criteria
+J4_outer_revision,HOLD,10.9375,5.46875,0.0,0,5.46875,0.0,1.0416666666666665,null_safety
+C0_gain_bound,HOLD,9.895833333333332,4.947916666666666,0.0,0,4.947916666666666,0.0,1.0416666666666665,null_safety
+C1_point_client,HOLD,9.895833333333332,4.947916666666666,0.0,0,4.947916666666666,0.0,1.0416666666666665,null_safety
+C2_term_veto,HOLD,2.083333333333333,1.0416666666666665,0.0,0,1.0416666666666665,0.0,0.0,high_gain;overall_gain
+C3_client_NI,HOLD,0.0,0.0,0.0,0,0.0,0.0,0.0,high_gain;overall_gain

@@ -1,0 +1,8 @@
+method,n,false_shared,false_local
+A_v11,48,4,2
+B_oracle_core,48,0,0
+C_oracle_local_refit,48,4,0
+D_oracle_both_refit,48,0,0
+L_oracle_local_conditioned,48,8,0
+R_predicted_core_refit,48,4,2
+U_unconditioned_search,48,8,0

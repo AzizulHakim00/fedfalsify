@@ -1,0 +1,4 @@
+method,n,converged,fallback,median_iterations
+partial_pool_ridge,432,432,0,1.0
+shared_local_lasso,432,432,0,170.0
+structured_group,432,432,0,153.5

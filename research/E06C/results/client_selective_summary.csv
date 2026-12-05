@@ -1,0 +1,10 @@
+strength,regime,n,pooled_selected
+standard,covariate_only,448,26
+standard,mean_centered,448,0
+standard,minority_sparse,448,0
+standard,rank_alias,448,0
+standard,reference_anchor,448,2
+standard,unconstrained,448,0
+weak,mean_centered,448,0
+weak,minority_sparse,448,2
+weak,reference_anchor,448,12

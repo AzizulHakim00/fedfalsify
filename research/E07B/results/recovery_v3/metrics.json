@@ -1,0 +1,20 @@
+{
+  "profile": "native",
+  "status": "PASS",
+  "selected_candidate": 6,
+  "expression": "(-110.93064291137314 + (population + (total_bedrooms + Sqrt(((-266.2920491718459 * longitude) + ((34.48205494002658 + ((-0.7073764186057673 * population) + (-0.614917057330909 * latitude))) * (364.27043617909425 + (housing_median_age + (longitude + (median_income + (-5.396706124403369 * total_bedrooms)))))))))))",
+  "complexity": 32,
+  "mse": 0.01726828388369679,
+  "rmse": 0.13140884248670937,
+  "nmse": 0.30783805062307273,
+  "mae": 0.09825771167325108,
+  "r2": 0.6921619493769273,
+  "coverage50": 0.5852842809364549,
+  "coverage95": 0.9518001180405272,
+  "mean_width95": 0.542529533572515,
+  "n_test": 5083,
+  "candidate_n": 7,
+  "successful_candidate_n": 7,
+  "failed_candidate_n": 0,
+  "native_example_not_clean_benchmark": true
+}

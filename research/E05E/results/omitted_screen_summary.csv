@@ -1,0 +1,10 @@
+scenario,noise_ratio,truth_incomplete_eval_only,n,flagged_n,flagged_pct,residual_signal_n,unestimable_n,not_rejected_n,no_excluded_terms_n
+natural,0.1,False,96,2,2.083333333333333,2,0,94,0
+natural,0.3,False,94,4,4.25531914893617,4,0,90,0
+natural,0.3,True,2,1,50.0,1,0,1,0
+omit_gated,0.1,True,72,72,100.0,72,0,0,0
+omit_gated,0.3,True,72,67,93.05555555555556,67,0,5,0
+omit_ordinary,0.1,True,96,96,100.0,96,0,0,0
+omit_ordinary,0.3,True,96,94,97.91666666666666,94,0,2,0
+oracle_complete,0.1,False,96,2,2.083333333333333,2,0,94,0
+oracle_complete,0.3,False,96,5,5.208333333333334,5,0,91,0

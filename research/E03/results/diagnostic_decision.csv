@@ -1,0 +1,4 @@
+Question,Decision,Primary_delta_pp,Overall_delta_pp,Reason
+Oracle nuisance conditioning: L-U,GO: investigate,60.416666666666664,60.416666666666664,"High-noise discovery support >=5 pp, lower descriptive CI >0, overall >=0"
+Downstream exact and joint-scope effects: L-U,Nonnegative,54.166666666666664,50.0,Exact and joint-scope changes; no requirement of statistical superiority
+No structural oracle search: U-A,HOLD: insufficient evidence,-44.79166666666667,-59.895833333333336,"High-noise exact >=5 pp, lower descriptive CI >0, no joint-scope or null-local loss"

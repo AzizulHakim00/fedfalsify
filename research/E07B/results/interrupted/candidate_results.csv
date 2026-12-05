@@ -1,0 +1,2 @@
+candidate,expression,status,log_marginal,seconds,error
+0,Sqrt(0.2914358099590808),FAIL,,98.80355289900035,ValueError('setting an array element with a sequence.')

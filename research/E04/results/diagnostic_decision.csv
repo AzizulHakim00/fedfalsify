@@ -1,0 +1,5 @@
+Arm,Decision,High_delta_pp,Overall_delta_pp,Low_delta_pp,Low_harms,Joint_scope_delta_pp,Null_shared_delta_pp,Null_local_delta_pp,Failed_criteria
+J1_full_joint,HOLD,6.25,-5.208333333333334,-16.666666666666664,16,-4.6875,10.416666666666668,6.25,high_gain;overall_gain;low_protection;joint_scope;null_safety
+J2_estimated_nuisance,HOLD,4.166666666666666,-6.25,-16.666666666666664,16,-5.729166666666666,6.25,12.5,high_gain;overall_gain;low_protection;joint_scope;null_safety
+J3_bank_joint,HOLD,6.25,-3.125,-12.5,12,-2.604166666666667,4.166666666666666,8.333333333333332,high_gain;overall_gain;low_protection;joint_scope;null_safety
+J4_outer_revision,GO: further pilot,11.458333333333332,5.729166666666666,0.0,0,5.729166666666666,0.0,0.0,

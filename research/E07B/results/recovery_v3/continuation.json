@@ -1,0 +1,9 @@
+{
+  "original_generation": 75,
+  "original_sha256": "b896dc2e62211b6b5ed87b17bbffb44de7f2b672b8e9bb6145a80ae2ed518b89",
+  "loaded_generation": 75,
+  "loaded_checkpoint": "/content/drive/MyDrive/FedFalsify/E07B_BFSR_author_v1/native/author_checkpoint.client.sr",
+  "population": 100,
+  "rng": "parent RNG restored for V3 receipts; generation-75 original RNG unavailable; multiprocessing schedule not guaranteed",
+  "exact_replay": false
+}

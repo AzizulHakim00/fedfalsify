@@ -1,0 +1,9 @@
+endpoint,contrast,n_pairs,delta_pp,repaired,harmed,cluster_CI_low_pp,cluster_CI_high_pp
+exact_recovery,B_oracle_core minus A_v11,192,9.895833333333332,23,4,6.770833333333333,13.541666666666666
+exact_recovery,R_predicted_core_refit minus A_v11,192,-2.083333333333333,0,4,-4.6875,0.0
+exact_recovery,B_oracle_core minus R_predicted_core_refit,192,11.979166666666668,23,0,8.333333333333332,15.625
+exact_recovery,C_oracle_local_refit minus A_v11,192,1.5625,3,0,0.0,3.125
+exact_recovery,D_oracle_both_refit minus A_v11,192,16.145833333333336,31,0,12.5,19.791666666666664
+joint_term_scope_exact,B_oracle_core minus R_predicted_core_refit,192,8.854166666666668,17,0,5.729166666666666,12.5
+joint_term_scope_exact,R_predicted_core_refit minus A_v11,192,-3.125,1,7,-5.729166666666666,-1.0416666666666665
+joint_term_scope_exact,B_oracle_core minus A_v11,192,5.729166666666666,18,7,2.083333333333333,10.416666666666668

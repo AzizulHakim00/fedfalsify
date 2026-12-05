@@ -1,0 +1,7 @@
+Arm,Decision,High_delta_pp,Overall_delta_pp,Low_delta_pp,Low_harms,Joint_scope_delta_pp,Null_shared_delta_pp,Null_local_delta_pp,Failed_criteria
+J4_outer_revision,GO: predictive criteria met (certificate audit separate),11.458333333333332,5.729166666666666,0.0,0,5.729166666666666,0.0,0.0,
+C0_gain_bound,GO: predictive criteria met (certificate audit separate),11.458333333333332,5.729166666666666,0.0,0,5.729166666666666,0.0,0.0,
+C1_point_client,GO: predictive criteria met (certificate audit separate),10.416666666666668,5.208333333333334,0.0,0,5.208333333333334,0.0,0.0,
+C2_term_veto,HOLD,2.083333333333333,1.0416666666666665,0.0,0,1.0416666666666665,0.0,0.0,high_gain;overall_gain
+C3_client_NI,HOLD,0.0,0.0,0.0,0,0.0,0.0,0.0,high_gain;overall_gain
+D0_scope_only,GO: predictive criteria met (certificate audit separate),11.458333333333332,5.729166666666666,0.0,0,5.729166666666666,0.0,0.0,
