@@ -1,0 +1,28 @@
+{
+  "status": "PASS_OFFLINE_ONLY",
+  "checks": [
+    "direct OLS, fixed nuisance, variance df and rank tests",
+    "eight real E03 evidence hashes, prior status, 192-condition disjoint fixture matrix",
+    "outer split is disjoint, exhaustive and v11-size compatible",
+    "three actual E04 joint-search fixtures, seven arms, PKL/NPZ reconstruction and engineering dashboard",
+    "two-condition partial checkpoint restore and deterministic recovery replay",
+    "partial dashboard and paired endpoint tables",
+    "1,344-row aggregation, 320 paired contrasts, seed bootstrap and four development gates",
+    "lightweight export, every included file digest matches manifest",
+    "corrupted committed artifact rejected",
+    "actual historical condition grid reconstructed (192, 12 per family/noise)",
+    "unchanged intervention builder and original exported patch SHA-256 verified",
+    "single-cell nbformat and syntax validation"
+  ],
+  "check_groups": 12,
+  "scientific_source_sha256": "73004845edf06549d10feaf34cddd9b4bade3ef5e055a1e80817ee48797c1202",
+  "actual_pinned_v11_executed_locally": false,
+  "actual_colab_python_install_tested_for_E04": false,
+  "limitation": "Local environment cannot resolve codeload.github.com. E04 joint numerical routines and workflow executed with a fixture generator and fixture v11; real E00 gate required before full run. Full-size aggregation test uses replicated fixture metrics, not scientific observations.",
+  "prior_e03_verified_files": 8,
+  "python_pin": "3.13.16",
+  "n_conditions": 192,
+  "arms": 7,
+  "source_lines": 1852,
+  "longest_line_chars": 163
+}

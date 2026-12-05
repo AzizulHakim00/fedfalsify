@@ -1,0 +1,25 @@
+{
+  "status": "OFFLINE_CHECKS_PASSED",
+  "groups": [
+    "Notebook format, exactly one cell, syntax and source capture",
+    "600 historical reference rows and source provenance checked against original archive",
+    "Frozen condition matrix, stage identifiers and disjoint engineering seeds",
+    "All eight family gate-role fixtures; wrong-role detection; C/D scope unavailable",
+    "Five-arm preflight orchestration, 15 fixture rows, PKL/NPZ reconstruction and resume",
+    "Corrupted artifact rejection, explicit quarantine and rerun of only one condition",
+    "Interrupted write recovery, duplicate rejection, metric validation and immutable protocol",
+    "Paired contrasts and seed-cluster intervals, decision gate, missing-arm rejection, dashboards",
+    "Strict historical source-archive mismatch rejection",
+    "Stable scientific engine fingerprint independent of session limit",
+    "Simulated Colab cell capture with changed settings and stale-source rejection"
+  ],
+  "actual_pinned_learner_executed": false,
+  "reason": "Container cannot resolve codeload.github.com. Real E00 is required in Colab.",
+  "reference_rows": 600,
+  "planned_research_conditions": 792,
+  "planned_research_records": 1560,
+  "engineering_conditions": 3,
+  "engineering_records": 15,
+  "notebook_sha256": "ff408b783f552ee4edb1e1c907160edd9a67e68b5d13c48cf1e3d6cc3129f191",
+  "python_source_sha256": "d5edf7f2fa61d530b0fd22f38a0053ad438c34a6b153cb4135301c662d369f0b"
+}

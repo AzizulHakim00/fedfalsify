@@ -1,0 +1,11 @@
+{
+  "syntax_and_single_cell": "PASS",
+  "scientific_functions_unchanged": "PASS (source compared with original)",
+  "saved_condition_replay_fixture": "PASS",
+  "structural_mismatch_rejected": "PASS",
+  "prediction_mismatch_rejected": "PASS",
+  "original_artifacts_unchanged_in_fixture": "PASS",
+  "actual_python_3_13_16_installation_tested": false,
+  "actual_colab_replay_tested": false,
+  "notes": "Local fixture only; no real E03 learner executed here. Original Python build identity not proven by patch version alone."
+}

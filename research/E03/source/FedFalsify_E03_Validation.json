@@ -1,0 +1,50 @@
+{
+  "version": "E03-v1",
+  "source_pin": "e58ff85a93a7498a6220a3032d153c02290de352",
+  "scientific_engine_sha256": "b072a6d6e93cd4af9ed83e70089f1e5d3d8b44b745afc415cf94e9c14905d057",
+  "source_sha256": "63ccba2f611bb24932204b6a5684ea6458a463dec8faf52ce7fcc35313fdf043",
+  "notebook_sha256": "a1a949b45ceb3eeabb38907ad7195f84e166b4b3e6f32d70bbee449b77f08f46",
+  "offline_checks": {
+    "python_compilation": "PASS",
+    "nbformat_single_code_cell": "PASS",
+    "v11_source_blob_and_six_patch_anchors": "PASS (GitHub source inspection)",
+    "FWL_direct_OLS": "PASS (30 randomized cases including rank-deficient and zero nuisance)",
+    "nuisance_shift_invariance": "PASS",
+    "empty_nuisance_identity": "PASS",
+    "rank_deficiency_detection": "PASS",
+    "prior_evidence_hash_and_tamper_rejection": "PASS (uploaded E01/E02 ZIP)",
+    "fresh_condition_grid": "PASS (reconstructed from archived matrix)",
+    "seven_arm_engineering_fixture": "PASS (fixture learner, not v11)",
+    "PKL_prediction_round_trip_and_resume": "PASS (fixture)",
+    "corrupt_artifact_rejection": "PASS",
+    "partial_dashboard_and_lightweight_export": "PASS (fixture)",
+    "complete_paired_statistics_and_decision": "PASS (1344 fixture records)",
+    "resume_settings_fingerprint_and_cell_capture": "PASS"
+  },
+  "actual_pinned_learner_executed_in_this_environment": false,
+  "actual_colab_execution": "PENDING E00",
+  "reason": "Container cannot resolve codeload.github.com; exact pinned source API and patch anchors inspected via GitHub connector. Existing V3.1 learner/environment previously executed by user, but E03 integration is not yet proven.",
+  "test_environment_note": "Local math tests used installed NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0; Colab pins historical versions.",
+  "planned": {
+    "engineering_conditions": 3,
+    "engineering_evaluations": 21,
+    "development_conditions": 192,
+    "development_evaluations": 1344,
+    "fresh_seeds": [
+      43001,
+      43002,
+      43003,
+      43004,
+      43005,
+      43006,
+      43007,
+      43008,
+      43009,
+      43010,
+      43011,
+      43012
+    ],
+    "reserved_confirmation_seeds": "11001\u201311999 not used"
+  },
+  "decision_thresholds": "Exploratory, assistant-selected; no confirmatory inference or demonstrated novel algorithm."
+}
