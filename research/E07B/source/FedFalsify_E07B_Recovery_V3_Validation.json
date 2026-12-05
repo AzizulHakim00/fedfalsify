@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "Frozen original path and fingerprint",
+    "Reject changed scientific config",
+    "Select generation 75 with no descendants",
+    "Latest committed descendant selected; unfinished ignored",
+    "Reject corrupt committed descendant without silent rollback",
+    "Reject corrupt original checkpoint",
+    "Restored population and client data validation",
+    "Reject changed client observations",
+    "Single-cell notebook and launcher consistency"
+  ],
+  "passed": 9,
+  "scope": "Offline fixtures, source inspection, syntax and notebook schema only. Real 482 MB checkpoint not accessible; Colab deserialization and scientific execution pending. No claim of bitwise replay."
+}
