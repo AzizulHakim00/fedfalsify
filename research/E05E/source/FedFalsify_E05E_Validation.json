@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "checks": {
+    "actual_E05D_archive_87_hashes": true,
+    "frozen_E04_functions_19": true,
+    "executed_E05D_predictive_and_certificate_functions_15_unchanged": true,
+    "worker_fingerprint": true,
+    "single_cell_full_run_defaults_and_source_match": true,
+    "archive_reuse_live_change_isolation_seed_history": true,
+    "corrupt_archive_and_frozen_snapshot_rejected": true,
+    "fresh_plan_fixture_192": true,
+    "original_numerical_and_gate_checks": true,
+    "original_certificate_and_mechanism_checks": true,
+    "new_omitted_signal_split_rank_checks": true,
+    "actual_schema_two_fixture_cases_all_modes_oracle_stress_and_serialization": true,
+    "guarded_csv_summaries_and_paired_contrasts_fixture": true,
+    "checkpoint_round_trip_and_dashboard_fixture": true,
+    "fixture_export_manifest_integrity": true
+  },
+  "count": 15,
+  "source_sha256": "4afa6151c508dead7755bc02f0af75bb2e8a9725ce4ac35c0da892483fa9a4a9",
+  "scientific_engine_sha256": "e53c672c665d0131f7fea9c62a750bd180b97ce57802bdb0ed4d906314f5cdc5",
+  "prior_archive_sha256": "22f575f3306fe8c3a4d34467cb718f9521dfc572c6cfdeb805cb543284e14ff6",
+  "limitations": "Local archive and synthetic/schema fixtures only; no real pinned learner execution, actual Colab preflight, or fresh scientific results. Fixture predictions are artificial for serialization testing."
+}

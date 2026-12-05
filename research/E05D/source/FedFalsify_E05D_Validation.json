@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "actual_E05C_archive_50_hashes": "PASS",
+    "archive_persistence_and_seed_history": "PASS",
+    "live_export_changes_not_used_or_overwritten": "PASS",
+    "corrupted_frozen_snapshot_rejected": "PASS",
+    "wrong_archive_rejected": "PASS",
+    "19_frozen_E04_functions": "PASS",
+    "fresh_192_condition_plan_fixture": "PASS",
+    "scope_only_guard": "PASS",
+    "reduced_HC3_equivalence_and_rank": "PASS",
+    "scope_and_HC3_numerical_fixtures": "PASS",
+    "16_arm_diagnostic_and_table_fixture": "PASS",
+    "checkpoint_and_dashboard_roundtrip_fixture": "PASS",
+    "single_cell_direct_worker_fingerprint": "PASS",
+    "replay_orchestration_fixture": "PASS",
+    "export_manifest_roundtrip_fixture": "PASS",
+    "archived_C0_null_case_scope_veto": "PASS"
+  },
+  "checks_passed": 16,
+  "scope": "Offline actual archived evidence checks and synthetic numerical/checkpoint fixtures only. No pinned learner execution, live Colab or fresh scientific results.",
+  "archive_sha256": "4d59eb94c079914aeb51eaab63163b2df0e1eede0bb90f3167fa8133fa176f1e",
+  "worker_sha256": "4024c009b2f33158c7e64bf4ac7466872bca5abc9e97dd14cab07dbfcecd0077",
+  "scientific_engine_sha256": "b9f9341f129a4b9d7788255989e17327afec025792bf055ebc272ad48240edaa",
+  "conditions": 192,
+  "methods": 16
+}
