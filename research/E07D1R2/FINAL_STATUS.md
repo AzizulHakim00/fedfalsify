@@ -1,0 +1,6 @@
+# E07-D1R2 final completion verification
+
+The supplied 294-line completion log was independently parsed: 34 new and 4 reused matched candidates, 38 unique candidates, all PASS; six held-out evaluation stages and six stronger refits completed, all stronger refits PASS. Final state COMPLETE_DIAGNOSTIC. The final ZIP previously supplied by the user was reopened in the current session: SHA-256 `5ebfc1d443a3a19ef1d0150f12cabb5f2e9d31b9457ea0cd0188630563b6e4be`, 227 entries, CRC clean, 226/226 included manifest hashes match, 132 binary artifacts omitted. All six formal status gates are true: native fixture, no sampling regression, unchanged likelihood, predictive evaluation, stress execution, and strong diagnostics. No protected confirmation seeds used. This is development evidence, not universal convergence or numerical robustness. Binary artifacts were not independently inspected.
+
+## Continuation
+Freeze D1R2; do not rerun. E07-D2 is already packaged and its single-cell notebook compiled successfully on reinspection. Run E07-D2 with MAX_NEW_CONDITIONS=1 and STAGE_TIMEOUT_SECONDS=7200, CPU, same Drive. First condition D2_01_02 at the expanded budget. Audit E07-D2 partial archive and log before releasing the condition limit. No E07-D2 execution results were supplied in the latest log. This commit records verification only, not new benchmark results.
