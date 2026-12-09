@@ -1,0 +1,767 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+========================================================================
+FEDFALSIFY-IS | E07-D2 | EXPANDED MATCHED BENCHMARK
+CPU | 18 development conditions | no confirmation seeds
+========================================================================
+[PASS] D1: 174 evidence files verified
+[PASS] D1R: 345 evidence files verified
+[PASS] D1R2: 226 evidence files verified
+[RUN] Verify pinned revision
+[DONE] Verify pinned revision | 0.3s
+[RUN] Restore locked dependencies
+[DONE] Restore locked dependencies | 0.5s
+[RUN] Check dependencies
+[DONE] Check dependencies | 0.1s
+[PASS] Existing checkpoint receipts and binary hashes verified: 95
+[PASS] Generation recovery adapter registered; original protocol unchanged
+[EXPORT] FedFalsify_E07D2_Partial_Tables.zip | conditions 5/18 | primary 51/162
+[REUSE] Native two-generation recovery test PASS
+[EXPORT] FedFalsify_E07D2_Partial_Tables.zip | conditions 5/18 | primary 51/162
+[REUSE] Complete condition D2_01_02
+[REUSE] Complete condition D2_01_01
+[REUSE] Complete condition D2_01_03
+[REUSE] Complete condition D2_01_04
+[REUSE] Complete condition D2_01_05
+
+------------------------------------------------------------------------
+CONDITION D2_01_06 | rank_alias | standard | noise 0.3
+------------------------------------------------------------------------
+[REUSE] D2_01_06 fixed adaptive_group PASS
+[REUSE] D2_01_06 fixed adaptive_group_blind PASS
+[REUSE] D2_01_06 fixed structured_group PASS
+[REUSE] D2_01_06 fixed pooled_BIC PASS
+[REUSE] D2_01_06 fixed dsl_sample PASS
+[REUSE] D2_01_06 fixed dirty_sample PASS
+[EXPORT] FedFalsify_E07D2_Partial_Tables.zip | conditions 5/18 | primary 51/162
+[REUSE] D2_01_06 search federated PASS
+[RUN] SEARCH D2_01_06 centralized
+      GP saved 33/50 | session 20s
+      GP saved 33/50 | session 40s
+      GP saved 33/50 | session 60s
+      GP saved 33/50 | session 80s
+      GP saved 34/50 | session 100s
+      GP saved 34/50 | session 120s
+      GP saved 34/50 | session 140s
+      GP saved 34/50 | session 160s
+      GP saved 34/50 | session 180s
+      GP saved 35/50 | session 200s
+      GP saved 35/50 | session 220s
+      GP saved 35/50 | session 240s
+      GP saved 35/50 | session 260s
+      GP saved 36/50 | session 280s
+      GP saved 36/50 | session 300s
+      GP saved 36/50 | session 320s
+      GP saved 37/50 | session 340s
+      GP saved 37/50 | session 360s
+      GP saved 37/50 | session 380s
+      GP saved 38/50 | session 400s
+      GP saved 38/50 | session 420s
+      GP saved 38/50 | session 440s
+      GP saved 38/50 | session 460s
+      GP saved 39/50 | session 480s
+      GP saved 39/50 | session 500s
+      GP saved 39/50 | session 520s
+      GP saved 40/50 | session 540s
+      GP saved 40/50 | session 560s
+      GP saved 40/50 | session 580s
+      GP saved 41/50 | session 600s
+      GP saved 41/50 | session 620s
+      GP saved 42/50 | session 640s
+      GP saved 42/50 | session 660s
+      GP saved 42/50 | session 680s
+      GP saved 42/50 | session 700s
+      GP saved 43/50 | session 721s
+      GP saved 43/50 | session 741s
+      GP saved 43/50 | session 761s
+      GP saved 44/50 | session 781s
+      GP saved 44/50 | session 801s
+      GP saved 44/50 | session 821s
+      GP saved 45/50 | session 841s
+      GP saved 45/50 | session 861s
+      GP saved 45/50 | session 881s
+      GP saved 45/50 | session 901s
+      GP saved 46/50 | session 921s
+      GP saved 46/50 | session 941s
+      GP saved 47/50 | session 961s
+      GP saved 47/50 | session 981s
+      GP saved 47/50 | session 1001s
+      GP saved 48/50 | session 1021s
+      GP saved 48/50 | session 1041s
+      GP saved 48/50 | session 1061s
+      GP saved 49/50 | session 1081s
+      GP saved 49/50 | session 1101s
+[DONE] SEARCH D2_01_06 centralized | 1103.7s
+[RESULT] D2_01_06 search centralized PASS | fits 16 | primary 51/162
+[RUN] EVALUATE D2_01_06 central_gp
+[DONE] EVALUATE D2_01_06 central_gp | 13.8s
+[RESULT] D2_01_06 evaluate central_gp PASS | fits 16 | primary 52/162
+[EXPORT] FedFalsify_E07D2_Partial_Tables.zip | conditions 5/18 | primary 52/162
+[RUN] FIT D2_01_06 bfsr_original 0
+      Working | 20s elapsed
+      Working | 40s elapsed
+      Working | 60s elapsed
+      Working | 80s elapsed
+[DONE] FIT D2_01_06 bfsr_original 0 | 88.2s
+[RESULT] D2_01_06 fit bfsr_original 0 FAIL | fits 17 | primary 52/162
+[RUN] FIT D2_01_06 bfsr_domain 0
+      Working | 20s elapsed
+      Working | 40s elapsed
+[DONE] FIT D2_01_06 bfsr_domain 0 | 59.9s
+[RESULT] D2_01_06 fit bfsr_domain 0 PASS | fits 18 | primary 52/162
+[RUN] FIT D2_01_06 bfsr_original 1
+      Working | 20s elapsed
+[DONE] FIT D2_01_06 bfsr_original 1 | 26.3s
+[RESULT] D2_01_06 fit bfsr_original 1 FAIL | fits 19 | primary 52/162
+[RUN] FIT D2_01_06 bfsr_domain 1
+      Working | 20s elapsed
+      Working | 40s elapsed
+[DONE] FIT D2_01_06 bfsr_domain 1 | 48.9s
+[RESULT] D2_01_06 fit bfsr_domain 1 PASS | fits 20 | primary 52/162
+[RUN] FIT D2_01_06 bfsr_original 2
+      Working | 20s elapsed
+[DONE] FIT D2_01_06 bfsr_original 2 | 22.6s
+[RESULT] D2_01_06 fit bfsr_original 2 FAIL | fits 21 | primary 52/162
+[RUN] FIT D2_01_06 bfsr_domain 2
+      Working | 20s elapsed
+      Working | 40s elapsed
+[DONE] FIT D2_01_06 bfsr_domain 2 | 44.5s
+[RESULT] D2_01_06 fit bfsr_domain 2 PASS | fits 22 | primary 52/162
+[RUN] FIT D2_01_06 bfsr_original 3
+      Working | 20s elapsed
+      Working | 40s elapsed
+[DONE] FIT D2_01_06 bfsr_original 3 | 46.5s
+[RESULT] D2_01_06 fit bfsr_original 3 PASS | fits 23 | primary 52/162
+[RUN] FIT D2_01_06 bfsr_domain 3
+      Working | 20s elapsed
+      Working | 40s elapsed
+[DONE] FIT D2_01_06 bfsr_domain 3 | 45.5s
+[RESULT] D2_01_06 fit bfsr_domain 3 PASS | fits 24 | primary 52/162
+[RUN] EVALUATE D2_01_06 bfsr_original
+      Working | 20s elapsed
+[DONE] EVALUATE D2_01_06 bfsr_original | 21.0s
+[RESULT] D2_01_06 evaluate bfsr_original PASS | fits 24 | primary 53/162
+[RUN] EVALUATE D2_01_06 bfsr_domain
+      Working | 20s elapsed
+[DONE] EVALUATE D2_01_06 bfsr_domain | 20.7s
+[RESULT] D2_01_06 evaluate bfsr_domain PASS | fits 24 | primary 54/162
+[RUN] EVALUATE D2_01_06 bfsr_original_screened
+[DONE] EVALUATE D2_01_06 bfsr_original_screened | 17.2s
+[RESULT] D2_01_06 evaluate bfsr_original_screened PASS | fits 24 | primary 54/162
+[RUN] EVALUATE D2_01_06 bfsr_domain_screened
+[DONE] EVALUATE D2_01_06 bfsr_domain_screened | 18.1s
+[RESULT] D2_01_06 evaluate bfsr_domain_screened PASS | fits 24 | primary 54/162
+[EXPORT] FedFalsify_E07D2_Partial_Tables.zip | conditions 6/18 | primary 54/162
+
+------------------------------------------------------------------------
+CONDITION D2_02_01 | covariate_only | standard | noise 0.3
+------------------------------------------------------------------------
+[RUN] DESIGN D2_02_01
+[DONE] DESIGN D2_02_01 | 13.6s
+[RUN] FIXED D2_02_01 adaptive_group
+[DONE] FIXED D2_02_01 adaptive_group | 14.3s
+[RESULT] D2_02_01 fixed adaptive_group PASS | fits 24 | primary 55/162
+[RUN] FIXED D2_02_01 adaptive_group_blind
+[DONE] FIXED D2_02_01 adaptive_group_blind | 14.3s
+[RESULT] D2_02_01 fixed adaptive_group_blind PASS | fits 24 | primary 56/162
+[RUN] FIXED D2_02_01 structured_group
+[DONE] FIXED D2_02_01 structured_group | 14.1s
+[RESULT] D2_02_01 fixed structured_group PASS | fits 24 | primary 57/162
+[RUN] FIXED D2_02_01 pooled_BIC
+[DONE] FIXED D2_02_01 pooled_BIC | 14.0s
+[RESULT] D2_02_01 fixed pooled_BIC PASS | fits 24 | primary 58/162
+[RUN] FIXED D2_02_01 dsl_sample
+[DONE] FIXED D2_02_01 dsl_sample | 13.9s
+[RESULT] D2_02_01 fixed dsl_sample PASS | fits 24 | primary 59/162
+[RUN] FIXED D2_02_01 dirty_sample
+[DONE] FIXED D2_02_01 dirty_sample | 14.2s
+[RESULT] D2_02_01 fixed dirty_sample PASS | fits 24 | primary 60/162
+[EXPORT] FedFalsify_E07D2_Partial_Tables.zip | conditions 6/18 | primary 60/162
+[RUN] SEARCH D2_02_01 federated
+      GP initializing | session 20s
+      GP initializing | session 40s
+      GP initializing | session 60s
+      GP initializing | session 80s
+      GP initializing | session 100s
+      GP initializing | session 120s
+      GP saved 0/50 | session 140s
+      GP saved 0/50 | session 160s
+      GP saved 0/50 | session 180s
+      GP saved 0/50 | session 200s
+      GP saved 0/50 | session 220s
+      GP saved 0/50 | session 240s
+      GP saved 0/50 | session 260s
+      GP saved 0/50 | session 280s
+      GP saved 1/50 | session 300s
+      GP saved 1/50 | session 320s
+      GP saved 1/50 | session 340s
+      GP saved 1/50 | session 360s
+      GP saved 1/50 | session 380s
+      GP saved 2/50 | session 400s
+      GP saved 2/50 | session 420s
+      GP saved 2/50 | session 440s
+      GP saved 2/50 | session 460s
+      GP saved 2/50 | session 480s
+      GP saved 3/50 | session 500s
+      GP saved 3/50 | session 520s
+      GP saved 3/50 | session 540s
+      GP saved 3/50 | session 560s
+      GP saved 4/50 | session 580s
+      GP saved 4/50 | session 600s
+      GP saved 4/50 | session 620s
+      GP saved 5/50 | session 640s
+      GP saved 5/50 | session 660s
+      GP saved 5/50 | session 680s
+      GP saved 5/50 | session 700s
+      GP saved 5/50 | session 720s
+      GP saved 6/50 | session 740s
+      GP saved 6/50 | session 760s
+      GP saved 6/50 | session 780s
+      GP saved 6/50 | session 800s
+      GP saved 7/50 | session 820s
+      GP saved 7/50 | session 840s
+      GP saved 7/50 | session 861s
+      GP saved 8/50 | session 881s
+      GP saved 8/50 | session 901s
+      GP saved 8/50 | session 921s
+      GP saved 8/50 | session 941s
+      GP saved 8/50 | session 961s
+      GP saved 8/50 | session 981s
+      GP saved 9/50 | session 1001s
+      GP saved 9/50 | session 1021s
+      GP saved 9/50 | session 1041s
+      GP saved 9/50 | session 1061s
+      GP saved 10/50 | session 1081s
+      GP saved 10/50 | session 1101s
+      GP saved 10/50 | session 1121s
+      GP saved 10/50 | session 1141s
+      GP saved 10/50 | session 1161s
+      GP saved 11/50 | session 1181s
+      GP saved 11/50 | session 1201s
+      GP saved 11/50 | session 1221s
+      GP saved 11/50 | session 1241s
+      GP saved 12/50 | session 1261s
+      GP saved 12/50 | session 1281s
+      GP saved 12/50 | session 1301s
+      GP saved 12/50 | session 1321s
+      GP saved 12/50 | session 1341s
+      GP saved 13/50 | session 1361s
+      GP saved 13/50 | session 1381s
+      GP saved 13/50 | session 1401s
+      GP saved 13/50 | session 1421s
+      GP saved 13/50 | session 1441s
+      GP saved 14/50 | session 1461s
+      GP saved 14/50 | session 1481s
+      GP saved 14/50 | session 1501s
+      GP saved 14/50 | session 1521s
+      GP saved 15/50 | session 1541s
+      GP saved 15/50 | session 1561s
+      GP saved 15/50 | session 1581s
+      GP saved 15/50 | session 1601s
+      GP saved 15/50 | session 1621s
+      GP saved 16/50 | session 1641s
+      GP saved 16/50 | session 1661s
+      GP saved 16/50 | session 1681s
+      GP saved 16/50 | session 1701s
+      GP saved 16/50 | session 1721s
+      GP saved 16/50 | session 1741s
+      GP saved 17/50 | session 1761s
+      GP saved 17/50 | session 1781s
+      GP saved 17/50 | session 1801s
+      GP saved 17/50 | session 1821s
+      GP saved 17/50 | session 1841s
+      GP saved 17/50 | session 1861s
+      GP saved 18/50 | session 1881s
+      GP saved 18/50 | session 1901s
+      GP saved 18/50 | session 1921s
+      GP saved 18/50 | session 1941s
+      GP saved 18/50 | session 1961s
+      GP saved 18/50 | session 1981s
+      GP saved 18/50 | session 2001s
+      GP saved 19/50 | session 2021s
+      GP saved 19/50 | session 2041s
+      GP saved 19/50 | session 2061s
+      GP saved 19/50 | session 2081s
+      GP saved 19/50 | session 2101s
+      GP saved 20/50 | session 2121s
+      GP saved 20/50 | session 2141s
+      GP saved 20/50 | session 2161s
+      GP saved 20/50 | session 2181s
+      GP saved 20/50 | session 2201s
+      GP saved 20/50 | session 2221s
+      GP saved 21/50 | session 2241s
+      GP saved 21/50 | session 2261s
+      GP saved 21/50 | session 2281s
+      GP saved 21/50 | session 2301s
+      GP saved 22/50 | session 2321s
+      GP saved 22/50 | session 2341s
+      GP saved 22/50 | session 2361s
+      GP saved 22/50 | session 2381s
+      GP saved 22/50 | session 2401s
+      GP saved 22/50 | session 2421s
+      GP saved 23/50 | session 2441s
+      GP saved 23/50 | session 2462s
+      GP saved 23/50 | session 2482s
+      GP saved 23/50 | session 2502s
+      GP saved 23/50 | session 2522s
+      GP saved 24/50 | session 2542s
+      GP saved 24/50 | session 2562s
+      GP saved 24/50 | session 2582s
+      GP saved 24/50 | session 2602s
+      GP saved 24/50 | session 2622s
+      GP saved 25/50 | session 2642s
+      GP saved 25/50 | session 2662s
+      GP saved 25/50 | session 2682s
+      GP saved 25/50 | session 2702s
+      GP saved 25/50 | session 2722s
+      GP saved 26/50 | session 2742s
+      GP saved 26/50 | session 2762s
+      GP saved 26/50 | session 2782s
+      GP saved 26/50 | session 2802s
+      GP saved 26/50 | session 2822s
+      GP saved 26/50 | session 2842s
+      GP saved 26/50 | session 2862s
+      GP saved 27/50 | session 2882s
+      GP saved 27/50 | session 2902s
+      GP saved 27/50 | session 2922s
+      GP saved 27/50 | session 2942s
+      GP saved 27/50 | session 2962s
+      GP saved 28/50 | session 2982s
+      GP saved 28/50 | session 3002s
+      GP saved 28/50 | session 3022s
+      GP saved 28/50 | session 3042s
+      GP saved 28/50 | session 3062s
+      GP saved 28/50 | session 3082s
+      GP saved 29/50 | session 3102s
+      GP saved 29/50 | session 3122s
+      GP saved 29/50 | session 3142s
+      GP saved 29/50 | session 3162s
+      GP saved 29/50 | session 3182s
+      GP saved 29/50 | session 3202s
+      GP saved 30/50 | session 3222s
+      GP saved 30/50 | session 3242s
+      GP saved 30/50 | session 3262s
+      GP saved 30/50 | session 3282s
+      GP saved 30/50 | session 3302s
+      GP saved 31/50 | session 3322s
+      GP saved 31/50 | session 3342s
+      GP saved 31/50 | session 3362s
+      GP saved 31/50 | session 3382s
+      GP saved 31/50 | session 3402s
+      GP saved 31/50 | session 3422s
+      GP saved 32/50 | session 3442s
+      GP saved 32/50 | session 3462s
+      GP saved 32/50 | session 3482s
+      GP saved 32/50 | session 3502s
+      GP saved 32/50 | session 3522s
+      GP saved 32/50 | session 3542s
+      GP saved 33/50 | session 3562s
+      GP saved 33/50 | session 3582s
+      GP saved 33/50 | session 3602s
+      GP saved 33/50 | session 3622s
+      GP saved 33/50 | session 3642s
+      GP saved 33/50 | session 3662s
+      GP saved 33/50 | session 3682s
+      GP saved 34/50 | session 3702s
+      GP saved 34/50 | session 3722s
+      GP saved 34/50 | session 3742s
+      GP saved 34/50 | session 3762s
+      GP saved 34/50 | session 3782s
+      GP saved 34/50 | session 3802s
+      GP saved 34/50 | session 3822s
+      GP saved 35/50 | session 3842s
+      GP saved 35/50 | session 3862s
+      GP saved 35/50 | session 3882s
+      GP saved 35/50 | session 3902s
+      GP saved 35/50 | session 3922s
+      GP saved 35/50 | session 3942s
+      GP saved 35/50 | session 3962s
+      GP saved 36/50 | session 3982s
+      GP saved 36/50 | session 4002s
+      GP saved 36/50 | session 4022s
+      GP saved 36/50 | session 4042s
+      GP saved 36/50 | session 4062s
+      GP saved 36/50 | session 4082s
+      GP saved 36/50 | session 4103s
+      GP saved 37/50 | session 4123s
+      GP saved 37/50 | session 4143s
+      GP saved 37/50 | session 4163s
+      GP saved 37/50 | session 4183s
+      GP saved 37/50 | session 4203s
+      GP saved 37/50 | session 4223s
+      GP saved 37/50 | session 4243s
+      GP saved 37/50 | session 4263s
+      GP saved 38/50 | session 4283s
+      GP saved 38/50 | session 4303s
+      GP saved 38/50 | session 4323s
+      GP saved 38/50 | session 4343s
+      GP saved 38/50 | session 4363s
+      GP saved 38/50 | session 4383s
+      GP saved 38/50 | session 4403s
+      GP saved 38/50 | session 4423s
+      GP saved 39/50 | session 4443s
+      GP saved 39/50 | session 4463s
+      GP saved 39/50 | session 4483s
+      GP saved 39/50 | session 4503s
+      GP saved 39/50 | session 4523s
+      GP saved 39/50 | session 4543s
+      GP saved 39/50 | session 4563s
+      GP saved 39/50 | session 4583s
+      GP saved 39/50 | session 4603s
+      GP saved 40/50 | session 4623s
+      GP saved 40/50 | session 4643s
+      GP saved 40/50 | session 4663s
+      GP saved 40/50 | session 4683s
+      GP saved 40/50 | session 4703s
+      GP saved 40/50 | session 4723s
+      GP saved 40/50 | session 4743s
+      GP saved 40/50 | session 4763s
+      GP saved 40/50 | session 4783s
+      GP saved 40/50 | session 4803s
+      GP saved 40/50 | session 4823s
+      GP saved 41/50 | session 4843s
+      GP saved 41/50 | session 4863s
+      GP saved 41/50 | session 4883s
+      GP saved 41/50 | session 4903s
+      GP saved 41/50 | session 4923s
+      GP saved 41/50 | session 4943s
+      GP saved 41/50 | session 4963s
+      GP saved 41/50 | session 4983s
+      GP saved 41/50 | session 5003s
+      GP saved 41/50 | session 5023s
+      GP saved 41/50 | session 5043s
+      GP saved 41/50 | session 5063s
+      GP saved 42/50 | session 5083s
+      GP saved 42/50 | session 5103s
+      GP saved 42/50 | session 5123s
+      GP saved 42/50 | session 5143s
+      GP saved 42/50 | session 5163s
+      GP saved 42/50 | session 5183s
+      GP saved 42/50 | session 5203s
+      GP saved 42/50 | session 5223s
+      GP saved 42/50 | session 5243s
+      GP saved 43/50 | session 5263s
+      GP saved 43/50 | session 5283s
+      GP saved 43/50 | session 5303s
+      GP saved 43/50 | session 5323s
+      GP saved 43/50 | session 5343s
+      GP saved 43/50 | session 5363s
+      GP saved 43/50 | session 5383s
+      GP saved 43/50 | session 5403s
+      GP saved 43/50 | session 5423s
+      GP saved 44/50 | session 5443s
+      GP saved 44/50 | session 5463s
+      GP saved 44/50 | session 5483s
+      GP saved 44/50 | session 5503s
+      GP saved 44/50 | session 5523s
+      GP saved 44/50 | session 5543s
+      GP saved 44/50 | session 5563s
+      GP saved 44/50 | session 5583s
+      GP saved 44/50 | session 5603s
+      GP saved 45/50 | session 5623s
+      GP saved 45/50 | session 5643s
+      GP saved 45/50 | session 5663s
+      GP saved 45/50 | session 5683s
+      GP saved 45/50 | session 5703s
+      GP saved 45/50 | session 5723s
+      GP saved 45/50 | session 5743s
+      GP saved 45/50 | session 5764s
+      GP saved 45/50 | session 5784s
+      GP saved 46/50 | session 5804s
+      GP saved 46/50 | session 5824s
+      GP saved 46/50 | session 5844s
+      GP saved 46/50 | session 5864s
+      GP saved 46/50 | session 5884s
+      GP saved 46/50 | session 5904s
+      GP saved 46/50 | session 5924s
+      GP saved 46/50 | session 5944s
+      GP saved 46/50 | session 5964s
+      GP saved 47/50 | session 5984s
+      GP saved 47/50 | session 6004s
+      GP saved 47/50 | session 6024s
+      GP saved 47/50 | session 6044s
+      GP saved 47/50 | session 6064s
+      GP saved 47/50 | session 6084s
+      GP saved 47/50 | session 6104s
+      GP saved 47/50 | session 6124s
+      GP saved 48/50 | session 6144s
+      GP saved 48/50 | session 6164s
+      GP saved 48/50 | session 6184s
+      GP saved 48/50 | session 6204s
+      GP saved 48/50 | session 6224s
+      GP saved 48/50 | session 6244s
+      GP saved 48/50 | session 6264s
+      GP saved 48/50 | session 6284s
+      GP saved 48/50 | session 6304s
+      GP saved 49/50 | session 6324s
+      GP saved 49/50 | session 6344s
+      GP saved 49/50 | session 6364s
+      GP saved 49/50 | session 6384s
+      GP saved 49/50 | session 6404s
+      GP saved 49/50 | session 6424s
+      GP saved 49/50 | session 6444s
+      GP saved 49/50 | session 6464s
+[DONE] SEARCH D2_02_01 federated | 6483.1s
+[RESULT] D2_02_01 search federated PASS | fits 24 | primary 60/162
+[RUN] SEARCH D2_02_01 centralized
+      GP initializing | session 20s
+      GP initializing | session 40s
+      GP initializing | session 60s
+      GP saved 0/50 | session 80s
+      GP saved 0/50 | session 100s
+      GP saved 0/50 | session 120s
+      GP saved 0/50 | session 140s
+      GP saved 1/50 | session 160s
+      GP saved 2/50 | session 180s
+      GP saved 2/50 | session 200s
+      GP saved 3/50 | session 220s
+      GP saved 3/50 | session 240s
+      GP saved 4/50 | session 260s
+      GP saved 5/50 | session 280s
+      GP saved 5/50 | session 300s
+      GP saved 6/50 | session 320s
+      GP saved 6/50 | session 340s
+      GP saved 7/50 | session 360s
+      GP saved 8/50 | session 380s
+      GP saved 8/50 | session 400s
+      GP saved 9/50 | session 420s
+      GP saved 9/50 | session 440s
+      GP saved 10/50 | session 460s
+      GP saved 11/50 | session 480s
+      GP saved 11/50 | session 500s
+      GP saved 12/50 | session 520s
+      GP saved 12/50 | session 540s
+      GP saved 13/50 | session 560s
+      GP saved 14/50 | session 580s
+      GP saved 14/50 | session 600s
+      GP saved 15/50 | session 620s
+      GP saved 15/50 | session 640s
+      GP saved 16/50 | session 660s
+      GP saved 16/50 | session 680s
+      GP saved 17/50 | session 700s
+      GP saved 17/50 | session 720s
+      GP saved 18/50 | session 740s
+      GP saved 18/50 | session 760s
+      GP saved 19/50 | session 780s
+      GP saved 20/50 | session 800s
+      GP saved 20/50 | session 821s
+      GP saved 21/50 | session 841s
+      GP saved 21/50 | session 861s
+      GP saved 21/50 | session 881s
+      GP saved 22/50 | session 901s
+      GP saved 22/50 | session 921s
+      GP saved 23/50 | session 941s
+      GP saved 23/50 | session 961s
+      GP saved 24/50 | session 981s
+      GP saved 24/50 | session 1001s
+      GP saved 24/50 | session 1021s
+      GP saved 25/50 | session 1041s
+      GP saved 25/50 | session 1061s
+      GP saved 26/50 | session 1081s
+      GP saved 26/50 | session 1101s
+      GP saved 27/50 | session 1121s
+      GP saved 27/50 | session 1141s
+      GP saved 27/50 | session 1161s
+      GP saved 28/50 | session 1181s
+      GP saved 28/50 | session 1201s
+      GP saved 29/50 | session 1221s
+      GP saved 29/50 | session 1241s
+      GP saved 29/50 | session 1261s
+      GP saved 30/50 | session 1281s
+      GP saved 30/50 | session 1301s
+      GP saved 30/50 | session 1321s
+      GP saved 31/50 | session 1341s
+      GP saved 31/50 | session 1361s
+      GP saved 31/50 | session 1381s
+      GP saved 31/50 | session 1401s
+      GP saved 32/50 | session 1421s
+      GP saved 32/50 | session 1441s
+      GP saved 32/50 | session 1461s
+      GP saved 32/50 | session 1481s
+      GP saved 33/50 | session 1501s
+      GP saved 33/50 | session 1521s
+      GP saved 33/50 | session 1541s
+      GP saved 33/50 | session 1561s
+      GP saved 34/50 | session 1581s
+      GP saved 34/50 | session 1601s
+      GP saved 34/50 | session 1621s
+      GP saved 34/50 | session 1641s
+      GP saved 35/50 | session 1661s
+      GP saved 35/50 | session 1681s
+      GP saved 35/50 | session 1701s
+      GP saved 35/50 | session 1721s
+      GP saved 36/50 | session 1741s
+      GP saved 36/50 | session 1761s
+      GP saved 36/50 | session 1781s
+      GP saved 37/50 | session 1801s
+      GP saved 37/50 | session 1821s
+      GP saved 37/50 | session 1841s
+      GP saved 38/50 | session 1861s
+      GP saved 38/50 | session 1881s
+      GP saved 38/50 | session 1901s
+      GP saved 39/50 | session 1921s
+      GP saved 39/50 | session 1941s
+      GP saved 39/50 | session 1961s
+      GP saved 40/50 | session 1981s
+      GP saved 40/50 | session 2001s
+      GP saved 40/50 | session 2021s
+      GP saved 41/50 | session 2041s
+      GP saved 41/50 | session 2061s
+      GP saved 42/50 | session 2081s
+      GP saved 42/50 | session 2101s
+      GP saved 42/50 | session 2121s
+      GP saved 43/50 | session 2141s
+      GP saved 43/50 | session 2161s
+      GP saved 44/50 | session 2181s
+      GP saved 44/50 | session 2201s
+      GP saved 45/50 | session 2221s
+      GP saved 45/50 | session 2241s
+      GP saved 45/50 | session 2261s
+      GP saved 46/50 | session 2281s
+      GP saved 46/50 | session 2301s
+      GP saved 46/50 | session 2321s
+      GP saved 47/50 | session 2342s
+      GP saved 47/50 | session 2362s
+      GP saved 48/50 | session 2382s
+      GP saved 48/50 | session 2402s
+      GP saved 49/50 | session 2422s
+      GP saved 49/50 | session 2442s
+      GP saved 50/50 | session 2462s
+[DONE] SEARCH D2_02_01 centralized | 2462.2s
+[RESULT] D2_02_01 search centralized PASS | fits 24 | primary 60/162
+[RUN] EVALUATE D2_02_01 central_gp
+[DONE] EVALUATE D2_02_01 central_gp | 14.6s
+[RESULT] D2_02_01 evaluate central_gp PASS | fits 24 | primary 61/162
+[EXPORT] FedFalsify_E07D2_Partial_Tables.zip | conditions 6/18 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_original 0
+      Working | 20s elapsed
+      Working | 40s elapsed
+[DONE] FIT D2_02_01 bfsr_original 0 | 56.6s
+[RESULT] D2_02_01 fit bfsr_original 0 PASS | fits 25 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_domain 0
+      Working | 20s elapsed
+      Working | 40s elapsed
+[DONE] FIT D2_02_01 bfsr_domain 0 | 52.1s
+[RESULT] D2_02_01 fit bfsr_domain 0 PASS | fits 26 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_original 1
+      Working | 20s elapsed
+      Working | 40s elapsed
+      Working | 60s elapsed
+[DONE] FIT D2_02_01 bfsr_original 1 | 65.6s
+[RESULT] D2_02_01 fit bfsr_original 1 PASS | fits 27 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_domain 1
+      Working | 20s elapsed
+      Working | 40s elapsed
+      Working | 60s elapsed
+[DONE] FIT D2_02_01 bfsr_domain 1 | 60.5s
+[RESULT] D2_02_01 fit bfsr_domain 1 PASS | fits 28 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_original 2
+      Working | 20s elapsed
+      Working | 40s elapsed
+      Working | 60s elapsed
+[DONE] FIT D2_02_01 bfsr_original 2 | 65.7s
+[RESULT] D2_02_01 fit bfsr_original 2 PASS | fits 29 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_domain 2
+      Working | 20s elapsed
+      Working | 40s elapsed
+[DONE] FIT D2_02_01 bfsr_domain 2 | 59.9s
+[RESULT] D2_02_01 fit bfsr_domain 2 PASS | fits 30 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_original 3
+      Working | 20s elapsed
+      Working | 40s elapsed
+      Working | 60s elapsed
+[DONE] FIT D2_02_01 bfsr_original 3 | 65.3s
+[RESULT] D2_02_01 fit bfsr_original 3 PASS | fits 31 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_domain 3
+      Working | 20s elapsed
+      Working | 40s elapsed
+      Working | 60s elapsed
+[DONE] FIT D2_02_01 bfsr_domain 3 | 61.5s
+[RESULT] D2_02_01 fit bfsr_domain 3 PASS | fits 32 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_original 4
+      Working | 20s elapsed
+      Working | 40s elapsed
+      Working | 60s elapsed
+[DONE] FIT D2_02_01 bfsr_original 4 | 70.1s
+[RESULT] D2_02_01 fit bfsr_original 4 PASS | fits 33 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_domain 4
+      Working | 20s elapsed
+      Working | 40s elapsed
+      Working | 60s elapsed
+[DONE] FIT D2_02_01 bfsr_domain 4 | 69.6s
+[RESULT] D2_02_01 fit bfsr_domain 4 PASS | fits 34 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_original 5
+      Working | 20s elapsed
+      Working | 40s elapsed
+      Working | 60s elapsed
+[DONE] FIT D2_02_01 bfsr_original 5 | 66.3s
+[RESULT] D2_02_01 fit bfsr_original 5 PASS | fits 35 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_domain 5
+      Working | 20s elapsed
+      Working | 40s elapsed
+      Working | 60s elapsed
+[DONE] FIT D2_02_01 bfsr_domain 5 | 65.7s
+[RESULT] D2_02_01 fit bfsr_domain 5 PASS | fits 36 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_original 6
+      Working | 20s elapsed
+      Working | 40s elapsed
+      Working | 60s elapsed
+[DONE] FIT D2_02_01 bfsr_original 6 | 61.4s
+[RESULT] D2_02_01 fit bfsr_original 6 PASS | fits 37 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_domain 6
+      Working | 20s elapsed
+      Working | 40s elapsed
+[DONE] FIT D2_02_01 bfsr_domain 6 | 59.7s
+[RESULT] D2_02_01 fit bfsr_domain 6 PASS | fits 38 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_original 7
+      Working | 20s elapsed
+      Working | 40s elapsed
+      Working | 60s elapsed
+[DONE] FIT D2_02_01 bfsr_original 7 | 69.7s
+[RESULT] D2_02_01 fit bfsr_original 7 PASS | fits 39 | primary 61/162
+[RUN] FIT D2_02_01 bfsr_domain 7
+      Working | 20s elapsed
+      Working | 40s elapsed
+      Working | 60s elapsed
+[DONE] FIT D2_02_01 bfsr_domain 7 | 63.9s
+[RESULT] D2_02_01 fit bfsr_domain 7 PASS | fits 40 | primary 61/162
+[RUN] EVALUATE D2_02_01 bfsr_original
+      Working | 20s elapsed
+[DONE] EVALUATE D2_02_01 bfsr_original | 22.2s
+[RESULT] D2_02_01 evaluate bfsr_original PASS | fits 40 | primary 62/162
+[RUN] EVALUATE D2_02_01 bfsr_domain
+[DONE] EVALUATE D2_02_01 bfsr_domain | 18.8s
+[RESULT] D2_02_01 evaluate bfsr_domain PASS | fits 40 | primary 63/162
+[RUN] EVALUATE D2_02_01 bfsr_original_screened
+[DONE] EVALUATE D2_02_01 bfsr_original_screened | 18.0s
+[RESULT] D2_02_01 evaluate bfsr_original_screened PASS | fits 40 | primary 63/162
+[RUN] EVALUATE D2_02_01 bfsr_domain_screened
+[DONE] EVALUATE D2_02_01 bfsr_domain_screened | 18.5s
+[RESULT] D2_02_01 evaluate bfsr_domain_screened PASS | fits 40 | primary 63/162
+[EXPORT] FedFalsify_E07D2_Partial_Tables.zip | conditions 7/18 | primary 63/162
+
+------------------------------------------------------------------------
+CONDITION D2_02_02 | minority_sparse | weak | noise 0.1
+------------------------------------------------------------------------
+[RUN] DESIGN D2_02_02
+[DONE] DESIGN D2_02_02 | 12.9s
+[RUN] FIXED D2_02_02 adaptive_group
+[DONE] FIXED D2_02_02 adaptive_group | 12.9s
+[RESULT] D2_02_02 fixed adaptive_group PASS | fits 40 | primary 64/162
+[RUN] FIXED D2_02_02 adaptive_group_blind
+[DONE] FIXED D2_02_02 adaptive_group_blind | 13.5s
+[RESULT] D2_02_02 fixed adaptive_group_blind PASS | fits 40 | primary 65/162
+[RUN] FIXED D2_02_02 structured_group
+[DONE] FIXED D2_02_02 structured_group | 13.6s
+[RESULT] D2_02_02 fixed structured_group PASS | fits 40 | primary 66/162
+[RUN] FIXED D2_02_02 pooled_BIC
+[DONE] FIXED D2_02_02 pooled_BIC | 14.0s
+[RESULT] D2_02_02 fixed pooled_BIC PASS | fits 40 | primary 67/162
+[RUN] FIXED D2_02_02 dsl_sample
+[DONE] FIXED D2_02_02 dsl_sample | 14.1s
+[RESULT] D2_02_02 fixed dsl_sample PASS | fits 40 | primary 68/162
+[RUN] FIXED D2_02_02 dirty_sample
+[DONE] FIXED D2_02_02 dirty_sample | 14.3s
+[RESULT] D2_02_02 fixed dirty_sample PASS | fits 40 | primary 69/162
+[EXPORT] FedFalsify_E07D2_Partial_Tables.zip | conditions 7/18 | primary 69/162
+[RUN] SEARCH D2_02_02 federated
+      GP initializing | session 20s
