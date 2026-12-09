@@ -1,0 +1,7 @@
+# Audited first-condition numerical tables
+
+These selected tables are from the uploaded FedFalsify_E07D2_Partial_Tables.zip with SHA-256 642ef21864585c93cb41ca8eb078c4ada9ab8f6cebdc10432125aa8159bc6902. This is the **one-condition** snapshot, D2_01_02 (minority_sparse, weak, noise 0.3, shifted, seed 64901). It is not the latest seven-condition result archive. The archive included 103 verified manifest-listed files, 19 receipts and 21 omitted binary artifacts. The original audit independently recomputed 337 numerical metrics from predictions (maximum absolute discrepancy approximately 4.44e-16); omitted posterior/model binaries could not be independently inspected.
+
+The best shifted NMSE was Adaptive Group (0.00226994), but Structured Group had the smallest worst-client MSE (0.00971317). Adaptive Group and its blind control produced identical point predictions in this condition. The domain correction changed shifted NMSE only slightly relative to original BFSR. All four Bayesian fits passed the diagnostic gates. The fixed dictionary contains the true terms, so do not treat this comparison as universal superiority over open symbolic search. One development condition supports descriptive evidence only, not confirmation.
+
+Published files: method_summary.csv, search_cost.csv, paired_candidate_transitions.csv. Remaining predictions, receipts and posterior artifacts are retained in the original archive/Drive, not in this selected GitHub snapshot. See the progress directory for newer console-derived counts.
