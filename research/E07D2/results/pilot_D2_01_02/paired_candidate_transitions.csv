@@ -1,0 +1,3 @@
+condition,candidate,original,domain,original_diagnostic,domain_diagnostic,log_marginal_delta
+D2_01_02,0,PASS,PASS,True,True,-0.49492921837401127
+D2_01_02,1,PASS,PASS,True,True,0.9268670101503176
