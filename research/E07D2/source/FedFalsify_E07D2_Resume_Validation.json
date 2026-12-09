@@ -1,0 +1,33 @@
+{
+  "status": "LOCAL_ENGINEERING_PASS",
+  "checks_passed": 21,
+  "checks": [
+    "generation markers atomic and retention 3",
+    "parent RNG preserved during checkpoint writes",
+    "full mock population and Pareto history restored",
+    "original callback graph preserved; recovery callback excluded",
+    "random states saved",
+    "incomplete temp ignored",
+    "corrupt latest falls back to generation 2",
+    "corrupt checkpoint quarantined",
+    "resumed checkpoint history persisted",
+    "wrong protocol rejected",
+    "all corrupt checkpoints refuse silent restart",
+    "frozen launcher scientific settings, plan, source verification and ledger unchanged",
+    "only command and experiment orchestration modified",
+    "uploaded worker matches actual audited archive byte-for-byte",
+    "worker SHA matches frozen protocol",
+    "existing archive checksums verified",
+    "prior completed condition remains present",
+    "single readable code cell",
+    "notebook compiles",
+    "embedded adapter byte-for-byte identical",
+    "adapter compiles"
+  ],
+  "native_BFSR_runtime_test": "PENDING: automatic two-generation native fixture in Colab",
+  "drive_execution": "PENDING",
+  "bitwise_replay_guaranteed": false,
+  "original_worker_sha256": "7ce401b997055bb4d675dd129f15e33350d13065b62b1bdccaf197ce7c10083e",
+  "adapter_sha256": "df5cb7e52caf71d7d712e1c7f843395cff22398f0449599f19454d2bf4f70987",
+  "notebook_sha256": "4b6f170ec9932c06502f958d4400eb7dcfdf884176d6f34cc8f9c594f40954ad"
+}
