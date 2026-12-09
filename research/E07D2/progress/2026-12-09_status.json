@@ -1,0 +1,65 @@
+{
+  "snapshot_date": "2026-12-09",
+  "evidence_level": "user_console_logs_not_full_numerical_audit",
+  "state": "PARTIAL",
+  "conditions_committed": 7,
+  "conditions_total": 18,
+  "primary_evaluations_committed": 69,
+  "primary_evaluations_total": 162,
+  "primary_successes_inferred_from_logs": 67,
+  "sensitivity_evaluations_committed": 14,
+  "sensitivity_evaluations_total": 36,
+  "search_committed": 15,
+  "search_total": 36,
+  "gp_generations_saved": 783,
+  "gp_generations_planned": 1800,
+  "bayesian_fits_committed": 40,
+  "verified_receipts_at_resume": 147,
+  "current": {
+    "condition": "D2_02_02",
+    "regime": "minority_sparse",
+    "strength": "weak",
+    "noise": 0.1,
+    "fixed_methods": "6/6 PASS",
+    "federated_search": "PASS",
+    "centralized_search": {
+      "generation_saved": 33,
+      "generation_budget": 50
+    },
+    "last_stop": "KeyboardInterrupt",
+    "latest_session_elapsed_seconds_observed": 60
+  },
+  "sampling": {
+    "original": {
+      "attempts": 20,
+      "pass": 14,
+      "fail": 6,
+      "primary_condition_pass": 5,
+      "screened_condition_pass": 3
+    },
+    "domain": {
+      "attempts": 20,
+      "pass": 20,
+      "fail": 0,
+      "primary_condition_pass": 7,
+      "screened_condition_pass": 4
+    }
+  },
+  "recovery": {
+    "native_two_generation_test": "PASS reported",
+    "full_benchmark_resume": "D2_01_03 resumed from generation 46 and completed; D2_01_06 centralized resumed at 33 and completed",
+    "bitwise_replay_guaranteed": false
+  },
+  "next": {
+    "runtime": "CPU",
+    "MAX_NEW_CONDITIONS": null,
+    "STAGE_TIMEOUT_SECONDS": 21600,
+    "expected_next_generation": 34
+  },
+  "numerical_archive_available": {
+    "conditions": 1,
+    "sha256": "642ef21864585c93cb41ca8eb078c4ada9ab8f6cebdc10432125aa8159bc6902"
+  },
+  "development_only": true,
+  "confirmation_seeds_used": false
+}
