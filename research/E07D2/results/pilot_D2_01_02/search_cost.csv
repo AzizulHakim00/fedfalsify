@@ -1,0 +1,3 @@
+condition,topology,status,generation,generation_budget,population,raw_candidates,candidate_n,search_seconds,seed,nominal_population_generation_slots
+D2_01_02,federated,PASS,50,50,100,2,2,6538.971037115,649011,5000
+D2_01_02,centralized,PASS,50,50,100,14,8,2648.4845373949993,649011,5000
