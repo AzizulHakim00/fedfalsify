@@ -1,0 +1,78 @@
+{
+  "audit_date": "2026-12-12",
+  "state": "COMPLETE_DEVELOPMENT",
+  "archive": {
+    "name": "FedFalsify_E07D2_Final_Tables.zip",
+    "bytes": 18114127,
+    "sha256": "95e4cf92f44319c81a8342b940696e0b8ca0edcf6273e014f9d55aa8009e31d8",
+    "included_hashes_verified": 1897,
+    "manifest_entries": 2545,
+    "omitted_pkl": 486,
+    "omitted_nc": 162,
+    "receipts": 429,
+    "receipt_file_references_matched": 2096,
+    "frozen_source_hashes_matched": 6
+  },
+  "verification": {
+    "prediction_records": 378880,
+    "prediction_tables": 185,
+    "recomputed_metrics": 5403,
+    "max_absolute_discrepancy": 8.881784197001252e-16,
+    "target_mismatches": 0,
+    "duplicate_within_table": 0,
+    "nonfinite_predictions": 0,
+    "diagnostic_flags_recomputed": 176,
+    "diagnostic_flag_mismatches": 0,
+    "diagnostic_parameter_records": 6585,
+    "client_stage_events": 663,
+    "fixed_solvers_converged": 108,
+    "fallbacks": 0
+  },
+  "completion": {
+    "conditions": 18,
+    "primary_receipts": 162,
+    "primary_success": 159,
+    "sensitivity_receipts": 36,
+    "gp_searches": 36,
+    "nominal_generations": 1800,
+    "bayesian_fits": 176,
+    "fit_success": 162,
+    "diagnostic_pass": 104
+  },
+  "paired_bfsr": {
+    "candidates": 88,
+    "original_success": 77,
+    "domain_success": 85,
+    "rescued": 8,
+    "regressions": 0,
+    "both_failed": 3,
+    "original_diagnostic": 50,
+    "domain_diagnostic": 54,
+    "diagnostic_rescued": 5,
+    "diagnostic_regression": 1,
+    "primary_success_original": 15,
+    "primary_success_domain": 18,
+    "screened_success_original": 12,
+    "screened_success_domain": 14,
+    "common_success_conditions": 15,
+    "mean_shifted_nmse_original": 0.19965789167934403,
+    "mean_shifted_nmse_domain": 0.193121,
+    "domain_relative_reduction": 0.03274091913289012,
+    "improved": 3,
+    "tied": 10,
+    "worse": 2
+  },
+  "recovery": {
+    "same_adapter_sha256": "df5cb7e52caf71d7d712e1c7f843395cff22398f0449599f19454d2bf4f70987",
+    "D2_02_05_federated_resume_history": [
+      0
+    ],
+    "D2_02_05_final_generation": 50,
+    "searches_with_resume": 9,
+    "bitwise_replay_guaranteed": false,
+    "recorded_search_hours": 58.76159642822974,
+    "recorded_bayesian_fit_hours": 2.6206844970405636
+  },
+  "development_only": true,
+  "confirmation_seeds_used": false
+}
